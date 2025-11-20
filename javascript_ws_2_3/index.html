@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    const scores = [90, 80, 70, 60, 40]
+    // for .. of 문으로 코드 작성
+    let length = scores.length
+    
+    let sum_socres = 0
+    console.log(length)
+    for (score of scores){
+      sum_socres += score
+    }
+    console.log(sum_socres)
+    console.log(sum_socres/length)
+    // while문으로 코드 작성
+
+    while (length>=0){
+      console.log(scores[length-1])
+      length -= 1
+    }
+
+  </script>
+</body>
+</html>
